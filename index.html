@@ -1,252 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harry Zeng — CEO & Founder of Haoyao Corporation. Berkeley-trained operator building enduring companies across technology, commerce, and wellness.">
+    <meta name="author" content="Harry Zeng">
+    <meta name="theme-color" content="#121212">
 
-        <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Harry Zeng — Haoyao Corporation">
+    <meta property="og:description" content="CEO & Founder. Building enduring companies with patience, taste, and discipline.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="assets/img/hy-logo-gold.png">
 
-        <!-- =====BOX ICONS===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
 
-        <title>Harry Zeng</title>
-    </head>
-    <body>
-        <!--===== HEADER =====-->
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div>
-                    <a href="#" class="nav__logo">Harry</a>
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <title>Harry Zeng — Haoyao Corporation</title>
+</head>
+<body>
+    <!-- gold hairline frame, echoing the business card -->
+    <div class="frame" aria-hidden="true"></div>
+
+    <!-- ===== NAV ===== -->
+    <header class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="#top" class="nav__brand">
+                <img src="assets/img/hy-logo-white.png" alt="" class="nav__mark">
+                <span class="nav__brand-text">
+                    <span class="nav__brand-name"><b>HAOYAO</b> CORPORATION</span>
+                    <span class="nav__brand-sub">Harry&nbsp;Zeng</span>
+                </span>
+            </a>
+
+            <nav class="nav__menu" id="nav-menu">
+                <a href="#profile" class="nav__link">Profile</a>
+                <a href="#ventures" class="nav__link">Ventures</a>
+                <a href="#credentials" class="nav__link">Credentials</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </nav>
+
+            <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="hero__inner container">
+                <div class="hero__text reveal">
+                    <p class="eyebrow">CEO &amp; Founder &middot; Haoyao Corporation</p>
+                    <h1 class="signature" aria-label="Harry Zeng">
+                        <span class="signature__ink">Harry Zeng</span>
+                    </h1>
+                    <span class="rule"></span>
+                    <p class="hero__lead">
+                        Building enduring companies with patience, taste, and discipline —
+                        across technology, commerce, and wellness.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#ventures" class="btn btn--solid">View Ventures</a>
+                        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+                    </div>
                 </div>
 
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#certificate" class="nav__link">Certificate</a></li>
-                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                <div class="hero__portrait reveal">
+                    <div class="portrait">
+                        <img src="assets/img/profile.jpg" alt="Portrait of Harry Zeng"
+                             onerror="this.onerror=null;this.src='assets/img/perfil.png'">
+                    </div>
+                    <p class="portrait__caption">Harry&nbsp;Zeng &middot; Los&nbsp;Angeles</p>
+                </div>
+            </div>
+
+            <div class="hero__scroll" aria-hidden="true">
+                <span>Scroll</span>
+                <span class="hero__scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- ===== PROFILE ===== -->
+        <section class="section section--profile" id="profile">
+            <div class="container section__grid">
+                <div class="section__aside reveal">
+                    <p class="section__index">01 — Profile</p>
+                </div>
+                <div class="section__body">
+                    <p class="lede reveal">
+                        Harry Zeng is the CEO and founder of
+                        <em>Haoyao&nbsp;Corporation</em>, a privately held company that builds
+                        and operates businesses across technology, commerce, and wellness.
+                    </p>
+                    <p class="prose reveal">
+                        Trained at the University of California, Berkeley, Harry pairs an
+                        engineer's precision with an owner's long view. He favours durable
+                        craftsmanship over noise — measuring success in decades rather than
+                        quarters, and in the quiet quality of the things he builds.
+                    </p>
+                    <p class="prose reveal">
+                        His work spans software systems, consumer brands, and logistics —
+                        held together by a single conviction: that taste, restraint, and
+                        rigour compound into something lasting.
+                    </p>
+
+                    <ul class="facts reveal">
+                        <li>
+                            <span class="facts__k">Role</span>
+                            <span class="facts__v">CEO &amp; Founder, Haoyao Corporation</span>
+                        </li>
+                        <li>
+                            <span class="facts__k">Education</span>
+                            <span class="facts__v">University of California, Berkeley</span>
+                        </li>
+                        <li>
+                            <span class="facts__k">Disciplines</span>
+                            <span class="facts__v">Software · Commerce · Wellness · Logistics</span>
+                        </li>
+                        <li>
+                            <span class="facts__k">Based</span>
+                            <span class="facts__v">Los Angeles, California</span>
+                        </li>
                     </ul>
                 </div>
-
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bx bx-menu'></i>
-                </div>
-            </nav>
-        </header>
-
-        <main class="l-main">
-            <!--===== HOME =====-->
-            <section class="home bd-grid" id="home">
-                <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Harry</span><br> Web Designer</h1>
-
-                    <a href="assets/resume/resume.png" class="button">Resume</a>
-                </div>
-
-                <div class="home__social">
-                    <a href="https://www.linkedin.com/in/harryzeng98/" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://gitlab.com/harryzeng1000/" class="home__social-icon"><i class='bx bxl-github' ></i></a>
-                    <a href="" class="home__social-icon"><i class="fa-brands fa-weixin"></i></a>
-                </div>
-
-                <div class="home__img">
-                    <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                        <mask id="mask0" mask-type="alpha">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                        </mask>
-                        <g mask="url(#mask0)">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                            <image class="home__blob-img" x="50" y="60" href="assets/img/perfil.png"/>
-                        </g>
-                    </svg>
-                </div>
-            </section>
-
-            <!--===== ABOUT =====-->
-            <section class="about section " id="about">
-                <h2 class="section-title">About</h2>
-
-                <div class="about__container bd-grid">
-                    <div class="about__img">
-                        <img src="assets/img/about.jpg" alt="">
-                    </div>
-                    
-                    <div>
-                        <h2 class="about__subtitle">I'am Harry</h2>
-                        <p class="about__text">Hi, I am Harry, a curious software engineer interested in new technologies, approaches, and patterns to create valuable software for customers. As a customer service and manager assistant, I was working in different positions in communication and management. those jobs make me get a lot of skills like self-learning, problem-solving, and task management. I believe those skills will help me when I get into the software positions. I look forward to joining a team to share my experiences and use the skills below to achieve our goals. Please reach out if you think we would work well together! My technical skills include: JavaScript, Java, Python, Django 4, Poetry, React.js, Redux, HTML, CSS, AWS, Heroku, JSON, PostgreSQL, and MongoDB</p>           
-                    </div>                                   
-                </div>
-            </section>
-
-            <!--===== SKILLS =====-->
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
-
-                <div class="skills__container bd-grid">          
-                    <div>
-                        <h2 class="skills__subtitle">Profesional Skills</h2>
-                        <p class="skills__text">My technical skills include: JavaScript, Java, Python, Django 4, Poetry, React.js, Redux, HTML, CSS, AWS, Heroku, JSON, PostgreSQL, MongoDB, Nomad, and Consul</p>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">HTML5</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">95%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-css3 skills__icon'></i>
-                                <span class="skills__name">CSS3</span>
-                            </div>
-                            <div class="skills__bar skills__css">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-javascript skills__icon' ></i>
-                                <span class="skills__name">JAVASCRIPT</span>
-                            </div>
-                            <div class="skills__bar skills__js">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">90%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxs-paint skills__icon'></i>
-                                <span class="skills__name">REACT</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div>              
-                        <img src="assets/img/work4.jpg" alt="" class="skills__img">
-                    </div>
-                </div>
-            </section>
-
-            <!--===== certificate =====-->
-            <section class="work section" id="certificate">
-                <h2 class="section-title">Certificate</h2>
-                <div class="work__container bd-grid">
-                    <figure>
-                        <a href="https://coursera.org/verify/EY8GH32957LY" class="work__img">
-                            <img src="assets/img/work5.jpg" alt="https://coursera.org/verify/EY8GH32957LY">
-                        </a>
-                        <figcaption>Foundations of Business Intelligence</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://coursera.org/verify/FPMZSU46TGY9" class="work__img">
-                            <img src="assets/img/work7.jpg" alt="https://coursera.org/verify/FPMZSU46TGY9">
-                        </a>
-                        <figcaption>Foundations of Digital Marketing and E-commerce</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://coursera.org/verify/284MQBA5D3VT" class="work__img">
-                            <img src="assets/img/work9.jpg" alt=":https://coursera.org/verify/284MQBA5D3VT">
-                        </a>
-                        <figcaption>Foundations: Data, Data, Everywhere</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://coursera.org/verify/ERHTYBZWP8VR" class="work__img">
-                            <img src="assets/img/work6.jpg" alt="https://coursera.org/verify/ERHTYBZWP8VR">
-                        </a>
-                        <figcaption>Programming with JavaScript</figcaption>
-                    </figure>
-                    
-                    <figure>
-                        <a href="https://coursera.org/verify/ENKGR9NRABRE" class="work__img">
-                            <img src="assets/img/work8.jpg" alt="https://coursera.org/verify/ENKGR9NRABRE">
-                        </a>
-                        <figcaption>Introduction to Back-End Development</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://coursera.org/verify/TYRQXPNK442N" class="work__img">
-                            <img src="assets/img/work10.jpg" alt="https://coursera.org/verify/TYRQXPNK442N">
-                        </a>
-                        <figcaption>Introduction to Front-End Development</figcaption>
-                    </figure>
-                </div>
-            </section>
-
-            <!--===== WORK =====-->
-            <section class="work section" id="work">
-                <h2 class="section-title">Work</h2>
-
-                <div class="work__container bd-grid">
-                    <figure>
-                        <a href="http://jingliving.netlify.app" class="work__img">
-                            <img src="assets/img/work1.jpg" alt="http://jingliving.netlify.app">
-                        </a>
-                        <figcaption>Jingliving Inc Start Up</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://lyrdle-ai.gitlab.io/module3-project-gamma" class="work__img">
-                            <img src="assets/img/work2.jpg" alt="https://lyrdle-ai.gitlab.io/module3-project-gamma">
-                        </a>
-                        <figcaption>Project Gamma</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="https://www.e2ship.net" class="work__img">
-                            <img src="assets/img/work3.jpg" alt="https://www.e2ship.net">
-                        </a>
-                        <figcaption>E2ship LTL System</figcaption>
-                    </figure>
-                </div>
-            </section>
-            
-
-            <!--===== CONTACT =====-->
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
-
-                    <div class="contact__container bd-grid">
-                        <form action="mailto:harrytsang0820@gmail.com" method="post" enctype="text/plain" class="contact__form">
-                            <input type="text" name="name" placeholder="Name" class="contact__input">
-                            <input type="email" name="email" placeholder="Email" class="contact__input">
-                            <textarea name="message" id="" cols="0" rows="10" class="contact__input"></textarea>
-                            <input type="submit" value="Submit" class="contact__button button">
-                        </form>
-                    </div>
-                    
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer">
-            <p class="footer__title">WeChat: HarryHALIZ</p>
-            <div class="footer__social">
-                <a href="https://www.facebook.com/harryzengggg" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
-                <a href="https://www.instagram.com/harryzengggg/" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
-                <a href="" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
             </div>
-            <p class="footer__copy">&#169; Harry Zeng. All rigths reserved</p>
-        </footer>
+        </section>
 
+        <!-- ===== VENTURES ===== -->
+        <section class="section section--ventures" id="ventures">
+            <div class="container">
+                <div class="section__head reveal">
+                    <p class="section__index">02 — Ventures</p>
+                    <h2 class="section__title">A portfolio built to last.</h2>
+                </div>
 
-        <!--===== SCROLL REVEAL =====-->
-        <script src="https://unpkg.com/scrollreveal"></script>
+                <ol class="ventures">
+                    <li class="venture reveal">
+                        <span class="venture__no">01</span>
+                        <a class="venture__main" href="https://hysaunas.com" target="_blank" rel="noopener">
+                            <h3 class="venture__name">Haoyao Saunas</h3>
+                            <p class="venture__desc">Premium wellness brand — designing and shipping considered sauna experiences for the home.</p>
+                        </a>
+                        <span class="venture__meta">Wellness · hysaunas.com</span>
+                    </li>
+                    <li class="venture reveal">
+                        <span class="venture__no">02</span>
+                        <a class="venture__main" href="https://www.e2ship.net" target="_blank" rel="noopener">
+                            <h3 class="venture__name">E2Ship LTL System</h3>
+                            <p class="venture__desc">A logistics platform streamlining less-than-truckload freight from quote to delivery.</p>
+                        </a>
+                        <span class="venture__meta">Logistics · e2ship.net</span>
+                    </li>
+                    <li class="venture reveal">
+                        <span class="venture__no">03</span>
+                        <a class="venture__main" href="http://jingliving.netlify.app" target="_blank" rel="noopener">
+                            <h3 class="venture__name">Jing Living</h3>
+                            <p class="venture__desc">A consumer venture bringing refined living goods to a discerning audience.</p>
+                        </a>
+                        <span class="venture__meta">Commerce · jingliving.app</span>
+                    </li>
+                    <li class="venture reveal">
+                        <span class="venture__no">04</span>
+                        <a class="venture__main" href="https://lyrdle-ai.gitlab.io/module3-project-gamma" target="_blank" rel="noopener">
+                            <h3 class="venture__name">Project Gamma</h3>
+                            <p class="venture__desc">A product engineering effort exploring software at the intersection of media and AI.</p>
+                        </a>
+                        <span class="venture__meta">Technology · Engineering</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
 
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+        <!-- ===== CREDENTIALS ===== -->
+        <section class="section section--credentials" id="credentials">
+            <div class="container section__grid">
+                <div class="section__aside reveal">
+                    <p class="section__index">03 — Credentials</p>
+                </div>
+                <div class="section__body">
+                    <h2 class="section__title reveal">Education &amp; selected credentials.</h2>
+
+                    <div class="cred reveal">
+                        <span class="cred__year">Education</span>
+                        <div class="cred__detail">
+                            <h3>University of California, Berkeley</h3>
+                            <p>Foundational training in engineering and quantitative thinking.</p>
+                        </div>
+                    </div>
+
+                    <div class="cred reveal">
+                        <span class="cred__year">Certified</span>
+                        <div class="cred__detail">
+                            <h3>Professional Certifications</h3>
+                            <ul class="cred__list">
+                                <li><a href="https://coursera.org/verify/EY8GH32957LY" target="_blank" rel="noopener">Foundations of Business Intelligence</a></li>
+                                <li><a href="https://coursera.org/verify/FPMZSU46TGY9" target="_blank" rel="noopener">Digital Marketing &amp; E-commerce</a></li>
+                                <li><a href="https://coursera.org/verify/284MQBA5D3VT" target="_blank" rel="noopener">Data — Data, Everywhere</a></li>
+                                <li><a href="https://coursera.org/verify/ERHTYBZWP8VR" target="_blank" rel="noopener">Programming with JavaScript</a></li>
+                                <li><a href="https://coursera.org/verify/ENKGR9NRABRE" target="_blank" rel="noopener">Introduction to Back-End Development</a></li>
+                                <li><a href="https://coursera.org/verify/TYRQXPNK442N" target="_blank" rel="noopener">Introduction to Front-End Development</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cred reveal">
+                        <span class="cred__year">Practice</span>
+                        <div class="cred__detail">
+                            <h3>Engineering &amp; Operations</h3>
+                            <p>JavaScript · Python · Java · React · Django · PostgreSQL · AWS — applied in service of building and running real companies.</p>
+                        </div>
+                    </div>
+
+                    <a href="assets/resume/resume.png" class="link-arrow reveal" target="_blank" rel="noopener">
+                        Curriculum Vitae <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT (card back · ivory) ===== -->
+        <section class="section section--contact" id="contact">
+            <span class="contact__accent" aria-hidden="true"></span>
+            <div class="container contact__grid">
+                <div class="contact__intro reveal">
+                    <img src="assets/img/hy-logo-black.png" alt="" class="contact__mark">
+                    <p class="contact__co"><b>HAOYAO</b> CORPORATION</p>
+                    <h2 class="contact__title">Let&rsquo;s build something enduring.</h2>
+                    <p class="contact__lead">
+                        For partnerships, investment, or considered conversation.
+                    </p>
+                    <p class="contact__name">Harry Zeng</p>
+                    <p class="contact__role">CEO &amp; Founder</p>
+                </div>
+
+                <div class="contact__links reveal">
+                    <a href="mailto:Haoyaocorp@gmail.com" class="contact__link">
+                        <span class="contact__k">Email</span>
+                        <span class="contact__v">Haoyaocorp@gmail.com</span>
+                    </a>
+                    <a href="tel:+16509182586" class="contact__link">
+                        <span class="contact__k">Telephone</span>
+                        <span class="contact__v">+1 650 918 2586</span>
+                    </a>
+                    <a href="https://haoyaocorp.com" target="_blank" rel="noopener" class="contact__link">
+                        <span class="contact__k">Web</span>
+                        <span class="contact__v">haoyaocorp.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/harryzeng98/" target="_blank" rel="noopener" class="contact__link">
+                        <span class="contact__k">LinkedIn</span>
+                        <span class="contact__v">/in/harryzeng98</span>
+                    </a>
+                    <div class="contact__link">
+                        <span class="contact__k">WeChat</span>
+                        <span class="contact__v">HarryHALIZ</span>
+                    </div>
+                    <div class="contact__link">
+                        <span class="contact__k">Office</span>
+                        <span class="contact__v">Unit 515A, 1759 Beloit Avenue,<br>Los Angeles, CA 90025</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span class="footer__brand"><b>HAOYAO</b> CORPORATION</span>
+            <span class="footer__copy">&copy; <span id="year"></span> Harry Zeng. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
 </html>

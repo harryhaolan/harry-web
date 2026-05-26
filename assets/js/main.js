@@ -1,56 +1,88 @@
-/*===== MENU SHOW =====*/ 
-const showMenu = (toggleId, navId) =>{
-    const toggle = document.getElementById(toggleId),
-    nav = document.getElementById(navId)
+/* ============================================================
+   Harry Zeng — Haoyao Corporation
+   ============================================================ */
+(function () {
+    "use strict";
 
-    if(toggle && nav){
-        toggle.addEventListener('click', ()=>{
-            nav.classList.toggle('show')
-        })
+    const nav = document.getElementById("nav");
+    const toggle = document.getElementById("nav-toggle");
+    const menu = document.getElementById("nav-menu");
+
+    /* ---- mobile menu ---- */
+    if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+            const open = nav.classList.toggle("is-open");
+            toggle.setAttribute("aria-expanded", String(open));
+        });
+        menu.querySelectorAll(".nav__link").forEach((link) =>
+            link.addEventListener("click", () => {
+                nav.classList.remove("is-open");
+                toggle.setAttribute("aria-expanded", "false");
+            })
+        );
     }
-}
-showMenu('nav-toggle','nav-menu')
 
-/*==================== REMOVE MENU MOBILE ====================*/
-const navLink = document.querySelectorAll('.nav__link')
-
-function linkAction(){
-    const navMenu = document.getElementById('nav-menu')
-    // When we click on each nav__link, we remove the show-menu class
-    navMenu.classList.remove('show')
-}
-navLink.forEach(n => n.addEventListener('click', linkAction))
-
-/*==================== SCROLL SECTIONS ACTIVE LINK ====================*/
-const sections = document.querySelectorAll('section[id]')
-
-function scrollActive(){
-    const scrollY = window.pageYOffset
-
-    sections.forEach(current =>{
-        const sectionHeight = current.offsetHeight
-        const sectionTop = current.offsetTop - 50;
-        sectionId = current.getAttribute('id')
-
-        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.add('active')
-        }else{
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.remove('active')
+    /* ---- handwritten signature: start drawing once the font is ready ---- */
+    const startWriting = () => document.body.classList.add("is-writing");
+    if (document.querySelector(".signature")) {
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(startWriting);
+            setTimeout(startWriting, 1500); // fallback if fonts hang
+        } else {
+            startWriting();
         }
-    })
-}
-window.addEventListener('scroll', scrollActive)
+    }
 
-/*===== SCROLL REVEAL ANIMATION =====*/
-const sr = ScrollReveal({
-    origin: 'top',
-    distance: '60px',
-    duration: 2000,
-    delay: 200,
-//     reset: true
-});
+    /* ---- nav background on scroll ---- */
+    const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
 
-sr.reveal('.home__data, .about__img, .skills__subtitle, .skills__text',{}); 
-sr.reveal('.home__img, .about__subtitle, .about__text, .skills__img',{delay: 400}); 
-sr.reveal('.home__social-icon',{ interval: 200}); 
-sr.reveal('.skills__data, .work__img, .contact__input',{interval: 200}); 
+    /* ---- scroll reveal ---- */
+    const reveals = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry, i) => {
+                    if (entry.isIntersecting) {
+                        // stagger siblings slightly for an editorial cascade
+                        entry.target.style.transitionDelay = (i % 4) * 80 + "ms";
+                        entry.target.classList.add("is-visible");
+                        io.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+        );
+        reveals.forEach((el) => io.observe(el));
+    } else {
+        reveals.forEach((el) => el.classList.add("is-visible"));
+    }
+
+    /* ---- active section in nav ---- */
+    const links = Array.from(document.querySelectorAll(".nav__link"));
+    const sections = links
+        .map((l) => document.querySelector(l.getAttribute("href")))
+        .filter(Boolean);
+
+    if ("IntersectionObserver" in window && sections.length) {
+        const spy = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const id = "#" + entry.target.id;
+                        links.forEach((l) =>
+                            l.classList.toggle("is-active", l.getAttribute("href") === id)
+                        );
+                    }
+                });
+            },
+            { threshold: 0.5 }
+        );
+        sections.forEach((s) => spy.observe(s));
+    }
+
+    /* ---- year ---- */
+    const year = document.getElementById("year");
+    if (year) year.textContent = new Date().getFullYear();
+})();
